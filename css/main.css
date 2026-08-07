@@ -18,24 +18,7 @@ body {
   color: var(--white);
   font-family: var(--mono);
   overflow-x: hidden;
-  cursor: none;
 }
-
-/* ---- Cursor ---- */
-.cursor {
-  position: fixed;
-  width: 10px;
-  height: 10px;
-  background: var(--red);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 9999;
-  left: 0; top: 0;
-  transform: translate(-50%, -50%);
-  transition: width 0.2s ease, height 0.2s ease;
-  mix-blend-mode: difference;
-}
-.cursor.expand { width: 36px; height: 36px; }
 
 /* ---- Nav ---- */
 nav {
@@ -113,7 +96,6 @@ nav {
   gap: 5px;
   background: none;
   border: none;
-  cursor: none;
   padding: 4px;
 }
 .nav-toggle span {

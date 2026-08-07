@@ -1,27 +1,3 @@
-/* ---- Custom cursor ---- */
-const cursor = document.getElementById('cursor');
-let mouseX = 0, mouseY = 0, curX = 0, curY = 0;
-
-document.addEventListener('mousemove', (e) => {
-  mouseX = e.clientX;
-  mouseY = e.clientY;
-});
-
-(function animateCursor() {
-  curX += (mouseX - curX) * 0.12;
-  curY += (mouseY - curY) * 0.12;
-  if (cursor) {
-    cursor.style.left = curX + 'px';
-    cursor.style.top  = curY + 'px';
-  }
-  requestAnimationFrame(animateCursor);
-})();
-
-document.querySelectorAll('a, button').forEach(el => {
-  el.addEventListener('mouseenter', () => cursor && cursor.classList.add('expand'));
-  el.addEventListener('mouseleave', () => cursor && cursor.classList.remove('expand'));
-});
-
 /* ---- Text scramble ---- */
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
 
