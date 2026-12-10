@@ -496,6 +496,11 @@
       .hero-img::after {
         background: linear-gradient(to bottom, transparent 50%, var(--black));
       }
+      .hero { grid-template-columns: minmax(0, 1fr); }
+      .hero-name {
+        font-size: 19vw;
+        margin-left: -3px;
+      }
       .hero-cta {
         margin-top: 32px;
         flex-wrap: nowrap;
@@ -514,10 +519,13 @@
       .services-section { padding: 64px 20px; }
       .services-grid { grid-template-columns: 1fr 1fr; }
       .areas-section { padding: 64px 20px; }
-      .areas-grid { grid-template-columns: 1fr 1fr; }
+      .areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .contact-strip { flex-direction: column; align-items: flex-start; gap: 28px; padding: 64px 20px; }
       .c-right { text-align: left; }
       .review-section { flex-direction: column; align-items: flex-start; padding: 48px 20px; }
+    }
+    @media (max-width: 400px) {
+      .areas-grid { grid-template-columns: minmax(0, 1fr); }
     }
   </style>
 </head>
